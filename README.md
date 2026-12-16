@@ -12,6 +12,10 @@ SmartBudget is a web application designed to help individuals manage their perso
 - Track personal income and expenses
 - Organize transactions by category
 - Dashboard for financial summaries
+<img width="1920" height="919" alt="b64e4c049692e88080cba8621436d685" src="https://github.com/user-attachments/assets/b12d7d00-6457-40dc-b168-46c71e834abb" />
+
+<img width="1920" height="919" alt="469118f09f580c579ba7e9cc7e0c4b2f" src="https://github.com/user-attachments/assets/587bb845-12c3-4f9b-a4c8-a2019c404c35" />
+
 
 ### Shared Projects
 - Create, update, and manage projects
@@ -20,6 +24,7 @@ SmartBudget is a web application designed to help individuals manage their perso
 - Accept or decline project invitations
 - Manage project members
 - Track shared project expenses
+<img width="1920" height="919" alt="8ec242efd90ef8b1ae459363c7df11a4" src="https://github.com/user-attachments/assets/1bb09112-aace-400e-afd0-413a4c6f100d" />
 
 ### Expense Splitting
 - Select participants for each shared expense

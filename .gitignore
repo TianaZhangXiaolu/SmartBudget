@@ -23,3 +23,12 @@ Thumbs.db
 
 # Logs
 *.log
+# Postman local settings
+.postman/
+
+# React (if applicable)
+frontend-react/node_modules/
+frontend-react/dist/
+
+# Build outputs
+build/
